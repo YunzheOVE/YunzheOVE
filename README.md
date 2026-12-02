@@ -23,11 +23,11 @@ New York, NY
 
 <!--START_SECTION:building-->
 - **[hunter-spatial](https://github.com/YunzheOVE/hunter-spatial)** — An interactive 3D spatial campus navigator and class wayfinding engine for CUNY Hunter College.  
-  <sub>`TypeScript` · pushed 1 day ago</sub>
-- **[nook](https://github.com/YunzheOVE/nook)** — A cozy pomodoro study timer. Pick a room, and watch it change as you focus.  
-  <sub>`TypeScript` · pushed 1 day ago</sub>
+  <sub>`TypeScript` · pushed 17 hours ago</sub>
+- **[pomodoro](https://github.com/YunzheOVE/pomodoro)** — A cozy pomodoro study timer. Pick a room, and watch it change as you focus.  
+  <sub>`TypeScript` · pushed 3 days ago</sub>
 - **[ascend](https://github.com/YunzheOVE/ascend)** — Local LeetCode-style judge for usaco.guide problems  
-  <sub>`Python` · pushed 15 days ago</sub>
+  <sub>`Python` · pushed 17 days ago</sub>
 <!--END_SECTION:building-->
 
 ### Selected work
@@ -50,10 +50,10 @@ Also: Opacus, NumPy, pandas, sentence-transformers, ChromaDB, Snowflake, MapLibr
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [YunzheOVE/hunter-spatial](https://github.com/YunzheOVE/hunter-spatial) <sub>· 2 days ago</sub>
-2. Pushed to [YunzheOVE/nook](https://github.com/YunzheOVE/nook) <sub>· 1 day ago</sub>
-3. Pushed to [YunzheOVE/ascend](https://github.com/YunzheOVE/ascend) <sub>· 17 days ago</sub>
-4. Pushed to [YunzheOVE/dp-subgroup-disparity](https://github.com/YunzheOVE/dp-subgroup-disparity) <sub>· 17 days ago</sub>
+1. Pushed to [YunzheOVE/hunter-spatial](https://github.com/YunzheOVE/hunter-spatial) <sub>· 17 hours ago</sub>
+2. Pushed to [YunzheOVE/pomodoro](https://github.com/YunzheOVE/pomodoro) <sub>· 3 days ago</sub>
+3. Pushed to [YunzheOVE/ascend](https://github.com/YunzheOVE/ascend) <sub>· 18 days ago</sub>
+4. Pushed to [YunzheOVE/dp-subgroup-disparity](https://github.com/YunzheOVE/dp-subgroup-disparity) <sub>· 18 days ago</sub>
 <!--END_SECTION:activity-->
 
 ### Contributions, in 3D
@@ -64,6 +64,6 @@ Also: Opacus, NumPy, pandas, sentence-transformers, ChromaDB, Snowflake, MapLibr
   <sub>More — including the 3D particle universe and my artwork — at <a href="https://yunzhezheng.me">yunzhezheng.me</a></sub>
   <br />
 <!--START_SECTION:updated-->
-<sub>Auto-updated daily by GitHub Actions · last run Nov 30, 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run Dec 2, 2026</sub>
 <!--END_SECTION:updated-->
 </div>
