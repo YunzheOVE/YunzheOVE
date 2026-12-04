@@ -23,11 +23,11 @@ New York, NY
 
 <!--START_SECTION:building-->
 - **[pomodoro](https://github.com/YunzheOVE/pomodoro)** — A cozy pomodoro study timer. Pick a room, and watch it change as you focus.  
-  <sub>`TypeScript` · pushed 8 hours ago</sub>
-- **[workflow](https://github.com/YunzheOVE/workflow)** — Agent- and model-agnostic 6-stage app build workflow skill and UI craft floor for AI coding agents  
-  <sub>pushed 11 hours ago</sub>
-- **[hunter-spatial](https://github.com/YunzheOVE/hunter-spatial)** — An interactive 3D spatial campus navigator and class wayfinding engine for CUNY Hunter College.  
   <sub>`TypeScript` · pushed 1 day ago</sub>
+- **[workflow](https://github.com/YunzheOVE/workflow)** — Agent and model-agnostic 6-stage app build workflow skill and UI craft floor for AI coding agents  
+  <sub>pushed 1 day ago</sub>
+- **[hunter-spatial](https://github.com/YunzheOVE/hunter-spatial)** — An interactive 3D spatial campus navigator and class wayfinding engine for CUNY Hunter College.  
+  <sub>`TypeScript` · pushed 3 days ago</sub>
 <!--END_SECTION:building-->
 
 ### Selected work
@@ -50,10 +50,11 @@ Also: Opacus, NumPy, pandas, sentence-transformers, ChromaDB, Snowflake, MapLibr
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [YunzheOVE/hunter-spatial](https://github.com/YunzheOVE/hunter-spatial) <sub>· 1 day ago</sub>
-2. Pushed to [YunzheOVE/pomodoro](https://github.com/YunzheOVE/pomodoro) <sub>· 4 days ago</sub>
-3. Pushed to [YunzheOVE/ascend](https://github.com/YunzheOVE/ascend) <sub>· 19 days ago</sub>
-4. Pushed to [YunzheOVE/dp-subgroup-disparity](https://github.com/YunzheOVE/dp-subgroup-disparity) <sub>· 19 days ago</sub>
+1. Pushed to [YunzheOVE/pomodoro](https://github.com/YunzheOVE/pomodoro) <sub>· 1 day ago</sub>
+2. Pushed to [YunzheOVE/workflow](https://github.com/YunzheOVE/workflow) <sub>· 1 day ago</sub>
+3. Pushed to [YunzheOVE/hunter-spatial](https://github.com/YunzheOVE/hunter-spatial) <sub>· 3 days ago</sub>
+4. Pushed to [YunzheOVE/ascend](https://github.com/YunzheOVE/ascend) <sub>· 20 days ago</sub>
+5. Pushed to [YunzheOVE/dp-subgroup-disparity](https://github.com/YunzheOVE/dp-subgroup-disparity) <sub>· 20 days ago</sub>
 <!--END_SECTION:activity-->
 
 ### Contributions, in 3D
@@ -64,6 +65,6 @@ Also: Opacus, NumPy, pandas, sentence-transformers, ChromaDB, Snowflake, MapLibr
   <sub>More — including the 3D particle universe and my artwork — at <a href="https://yunzhezheng.me">yunzhezheng.me</a></sub>
   <br />
 <!--START_SECTION:updated-->
-<sub>Auto-updated daily by GitHub Actions · last run Dec 3, 2026</sub>
+<sub>Auto-updated daily by GitHub Actions · last run Dec 4, 2026</sub>
 <!--END_SECTION:updated-->
 </div>
